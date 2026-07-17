@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "BasicToolCalling": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "AZURE_OPENAI_KEY": "",
+        "AZURE_OPENAI_ENDPOINT": ""
+      }
+    }
+  }
+}

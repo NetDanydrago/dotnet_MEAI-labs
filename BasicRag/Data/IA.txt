@@ -1,0 +1,13 @@
+(IA) es una rama de la informática que busca crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana. Estas tareas incluyen reconocer patrones, aprender de la experiencia, comprender lenguaje natural, tomar decisiones y resolver problemas complejos. La IA combina algoritmos, modelos matemáticos y grandes volúmenes de datos para simular procesos cognitivos.
+
+Existen diferentes enfoques:
+
+IA débil o estrecha, diseñada para tareas específicas como asistentes virtuales o sistemas de recomendación.
+
+IA fuerte o general, que aspira a razonar y aprender en múltiples contextos como lo haría un ser humano.
+
+Las técnicas más comunes incluyen el aprendizaje automático (machine learning), donde los sistemas mejoran su desempeño a medida que procesan más datos, y el aprendizaje profundo (deep learning), que utiliza redes neuronales inspiradas en el cerebro humano para reconocer imágenes, voz o texto.
+
+La IA se aplica en campos como la medicina (diagnóstico asistido), la industria (automatización), el comercio (personalización de ofertas) y la vida cotidiana (traducción automática, chatbots, vehículos autónomos).
+
+En resumen, la inteligencia artificial es la capacidad de las máquinas para aprender, razonar y actuar de manera inteligente, transformando cómo interactuamos con la tecnología y potenciando la innovación en múltiples áreas.

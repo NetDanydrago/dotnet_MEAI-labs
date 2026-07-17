@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BasicChat/BasicChat.csproj" />
+  <Project Path="BasicChatMultimodal/BasicChatMultimodal.csproj" />
+  <Project Path="BasicRag/BasicRag.csproj" />
+  <Project Path="BasicToolCalling/BasicToolCalling.csproj" />
+  <Project Path="BasicToolCallingMcp/BasicToolCallingMcp.csproj" />
+</Solution>

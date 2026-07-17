@@ -1,0 +1,30 @@
+Ciberseguridad
+La ciberseguridad es el conjunto de prácticas, tecnologías y políticas destinadas a proteger sistemas, redes y datos 
+frente a amenazas digitales. En un mundo cada vez más interconectado, donde la información es uno de los activos más 
+valiosos, la ciberseguridad se ha convertido en un tema crítico.
+
+Los riesgos son múltiples: robo de información, fraudes, ataques de ransomware, espionaje digital y 
+vulneraciones de privacidad. Con el auge del trabajo remoto y la digitalización de procesos, los ciberdelincuentes
+ han encontrado más oportunidades para explotar debilidades.
+
+Las medidas de protección incluyen:
+
+Firewalls y sistemas de detección de intrusos.
+
+Cifrado de datos para garantizar la confidencialidad.
+
+Autenticación multifactor que añade capas de seguridad.
+
+Monitoreo constante de redes para detectar anomalías.
+
+Capacitación de usuarios, ya que muchas brechas ocurren por errores humanos, como abrir correos de phishing.
+
+A nivel empresarial, la ciberseguridad es esencial para mantener la confianza de clientes y cumplir regulaciones. 
+En el ámbito personal, proteger contraseñas, actualizar software y evitar redes públicas inseguras son pasos básicos.
+
+El futuro de la ciberseguridad apunta hacia sistemas más autónomos, capaces de detectar y responder a amenazas en 
+tiempo real, apoyados por inteligencia artificial y análisis predictivo. También se espera un mayor énfasis en la 
+ciberresiliencia, es decir, la capacidad de recuperarse rápidamente tras un ataque.
+
+En conclusión, la ciberseguridad no es solo una medida técnica, sino un pilar estratégico para garantizar
+ la continuidad de negocios, proteger la privacidad y mantener la confianza en un mundo digital.
